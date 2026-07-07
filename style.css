@@ -1,0 +1,31 @@
+*{font-family: Arial, Helvetica, sans-serif;}
+body{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#body{
+    height: 70vh;
+    width: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: white;
+
+}
+.up{
+    background-color: yellow;
+    .up p{color: black;}
+}
+.middle{
+    background-color: white;
+    .middle p{color: black;}
+}
+.down{
+    background-color: green;
+    .down p{color: black;}
+}
